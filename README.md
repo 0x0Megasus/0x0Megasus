@@ -36,10 +36,6 @@ I enjoy low-level programming with C, backend architecture, clean UI/UX, and wor
 ![npm](https://img.shields.io/badge/npm-20232A?style=for-the-badge&logo=npm&logoColor=CB3837)
 ![Docker](https://img.shields.io/badge/Docker-20232A?style=for-the-badge&logo=docker&logoColor=2496ED)
 
-### Deployment :
-![Vercel](https://img.shields.io/badge/Vercel-20232A?style=for-the-badge&logo=vercel&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-20232A?style=for-the-badge&logo=railway&logoColor=white)
-
 ```python
 while alive:
     code.write(clean=True)
