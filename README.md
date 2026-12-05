@@ -39,7 +39,7 @@ I enjoy low-level programming with C, backend architecture, clean UI/UX, and wor
 ```python
 while alive:
     code.write(clean=True)
-    deploy.push("Vercel", "Railway")
+    deploy.push()
     skills.learn("something_new")
     coffee.drink() if tired else None
 ```
